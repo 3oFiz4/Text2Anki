@@ -1,0 +1,7 @@
+TARGET DECK: Biology::Cells
+
+Mitochondria||Powerhouse of the cell
+ATP||Energy currency
+I am an alpha male||Because ergo cogito sum!!!
+
+Watashi ha {{c1::Eithin}} desu! Demo, kimi no saisai ha, {{c2::wakanai}}
